@@ -1,0 +1,32 @@
+.anchorflow {
+  margin: 16px 0;
+  font-size: 16px;
+}
+
+.anchorflow__title {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.anchorflow__list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.anchorflow__item {
+  margin: 4px 0;
+}
+
+.anchorflow__link {
+  text-decoration: none;
+}
+
+.anchorflow--boxed {
+  padding: 12px 14px;
+  border: 1px solid rgba(0,0,0,.12);
+  border-radius: 10px;
+}
+.anchorflow__sublist {
+  margin: 6px 0 6px 14px;
+  padding-left: 14px;
+}
