@@ -15,7 +15,7 @@ AnchorFlow generates a table of contents from H2–H4 headings, supports short T
 ```text
 [anchorflow]
 [anchorflow title="Содержание" min="3"]
-
+```
 ## 🌐 Project Page
 
 Full documentation and development story:
